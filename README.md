@@ -49,18 +49,6 @@ Dimension Tables:
 
 - Databricks SQL and Spark SQL for data transformations and modeling
 
-## 📂 Repository Structure
-
-databricks-data-modelling/
-│
-├─ Notebooks/
-│ ├─ Source.ipynb # Source dataset creation
-│ ├─ Bronze.ipynb # Bronze layer ingestion
-│ ├─ Silver.ipynb # Silver layer transformations
-│ └─ Gold.ipynb # Gold layer Star Schema creation
-│
-└─ README.md # Project documentation
-
 ## 🚀 How to Run This Project
 
 To run this project on your own Databricks workspace:
